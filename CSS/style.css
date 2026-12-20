@@ -1,0 +1,291 @@
+ :root {
+     --navy: #19324a;
+     --blue: #dce9ef;
+     --cream: #f6f4ec;
+     --gold: #c89a57;
+     --white: #fff;
+ }
+
+ * {
+     box-sizing: border-box;
+     margin: 0;
+     padding: 0;
+ }
+
+ body {
+     color: #333;
+     background: var(--cream);
+     font-family: "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+     line-height: 1.7;
+ }
+
+ a {
+     color: inherit;
+     text-decoration: none;
+ }
+
+ img {
+     display: block;
+     width: 100%;
+     height: 100%;
+     object-fit: cover;
+ }
+
+ .container {
+     width: min(1120px, calc(100% - 40px));
+     margin-inline: auto;
+ }
+
+ nav {
+     position: absolute;
+     z-index: 10;
+     width: 100%;
+     padding: 18px 0;
+     color: var(--white);
+ }
+
+ .nav-inner {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+ }
+
+ .brand {
+     font-size: 22px;
+     font-weight: 700;
+     letter-spacing: 2px;
+ }
+
+ .nav-links {
+     display: flex;
+     gap: 28px;
+     font-size: 15px;
+ }
+
+ .nav-links a {
+     padding-bottom: 3px;
+     border-bottom: 1px solid transparent;
+ }
+
+ .nav-links a:hover {
+     border-bottom-color: var(--white);
+ }
+
+ .hero {
+     position: relative;
+     min-height: 520px;
+     background:
+         linear-gradient(90deg, rgba(20, 42, 61, 0.72), rgba(20, 42, 61, 0.15)),
+         url("https://picsum.photos/id/1060/1600/900") center 48% / cover no-repeat;
+     color: var(--white);
+ }
+
+ .hero-content {
+     display: flex;
+     min-height: 520px;
+     align-items: center;
+     padding-top: 70px;
+ }
+
+ .hero-text {
+     max-width: 590px;
+ }
+
+ .hero h1 {
+     margin-bottom: 14px;
+     font-family: Georgia, "Times New Roman", serif;
+     font-size: clamp(46px, 7vw, 82px);
+     line-height: 1.05;
+     letter-spacing: 4px;
+ }
+
+ .hero p {
+     font-size: clamp(18px, 2.5vw, 25px);
+ }
+
+ section {
+     padding: 72px 0;
+ }
+
+ .section-title {
+     margin-bottom: 30px;
+     color: var(--navy);
+     font-family: Georgia, "Times New Roman", serif;
+     font-size: clamp(30px, 5vw, 46px);
+     font-weight: 400;
+     text-align: center;
+     letter-spacing: 3px;
+ }
+
+ .features {
+     display: grid;
+     grid-template-columns: repeat(3, 1fr);
+     gap: 24px;
+ }
+
+ .feature-card {
+     min-height: 240px;
+     padding: 38px 28px;
+     border: 1px solid #ddd;
+     background: var(--white);
+     text-align: center;
+ }
+
+ .feature-number {
+     display: block;
+     margin-bottom: 12px;
+     color: var(--gold);
+     font-family: Georgia, serif;
+     font-size: 34px;
+ }
+
+ .feature-card h3 {
+     margin-bottom: 12px;
+     color: var(--navy);
+ }
+
+ .instructor {
+     background: var(--blue);
+ }
+
+ .instructor-grid {
+     display: grid;
+     grid-template-columns: 0.9fr 1.1fr;
+     align-items: center;
+     gap: 50px;
+ }
+
+ .instructor-image {
+     height: 360px;
+     overflow: hidden;
+ }
+
+ .instructor-image img {
+     border-radius: 4px;
+ }
+
+ .instructor-text h2 {
+     margin-bottom: 18px;
+     color: var(--navy);
+     font-family: Georgia, serif;
+     font-size: 38px;
+     font-weight: 400;
+ }
+
+ .course-grid {
+     display: grid;
+     grid-template-columns: repeat(4, 1fr);
+     gap: 18px;
+ }
+
+ .course-card {
+     overflow: hidden;
+     background: var(--white);
+ }
+
+ .course-card div {
+     height: 170px;
+ }
+
+ .course-card h3 {
+     padding: 16px;
+     color: var(--navy);
+     text-align: center;
+ }
+
+ .contact {
+     background: var(--navy);
+     color: var(--white);
+ }
+
+ .contact-grid {
+     display: grid;
+     grid-template-columns: 0.8fr 1.2fr;
+     gap: 40px;
+ }
+
+ .contact h2 {
+     margin-bottom: 24px;
+     font-family: Georgia, serif;
+     font-size: 38px;
+     font-weight: 400;
+ }
+
+ .contact-details p {
+     margin-bottom: 12px;
+ }
+
+ .map {
+     min-height: 280px;
+     border: 0;
+     width: 100%;
+ }
+
+ footer {
+     padding: 18px 0;
+     background: #102638;
+     color: #dce6ec;
+     text-align: center;
+     font-size: 13px;
+ }
+
+ @media (max-width: 900px) {
+
+     .features,
+     .course-grid {
+         grid-template-columns: repeat(2, 1fr);
+     }
+
+     .instructor-grid,
+     .contact-grid {
+         grid-template-columns: 1fr;
+     }
+
+     .instructor-image {
+         height: 320px;
+     }
+ }
+
+ @media (max-width: 600px) {
+     .container {
+         width: min(100% - 28px, 1120px);
+     }
+
+     nav {
+         padding: 14px 0;
+     }
+
+     .nav-links {
+         display: none;
+     }
+
+     .hero,
+     .hero-content {
+         min-height: 430px;
+     }
+
+     section {
+         padding: 48px 0;
+     }
+
+     .features,
+     .course-grid {
+         grid-template-columns: 1fr;
+     }
+
+     .feature-card {
+         min-height: 0;
+     }
+
+     .instructor-grid {
+         gap: 28px;
+     }
+
+     .instructor-image {
+         height: 260px;
+     }
+
+     .hero h1 {
+         font-size: 44px;
+     }
+ }
